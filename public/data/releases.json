@@ -1,6 +1,14 @@
 {
   "releases": [
     {
+      "version": "1.23.1",
+      "date": "2026-12-09",
+      "title": "Accessibility and deployment tooling maintenance",
+      "changes": [
+        "Update axe-core Playwright to 4.14.1 and Wrangler to 4.169.1 for maintenance and accessibility test reliability."
+      ]
+    },
+    {
       "version": "1.23.0",
       "date": "2026-11-23",
       "title": "Expanded Scripture quotation register",
