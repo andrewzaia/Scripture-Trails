@@ -1,0 +1,28 @@
+name: Prepare v1.23.1 maintenance
+on:
+  push:
+    branches: [release/1.23.1-dependency-maintenance]
+    paths: [.github/workflows/prepare-1.23.1.yml]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - run: npm ci
+      - name: Generate patch release
+        run: |
+          test "$(node -p 'require("./package.json").version')" = "1.23.0"
+          npm run release -- patch "Accessibility and deployment tooling maintenance" "Update axe-core Playwright to 4.14.1 and Wrangler to 4.169.1 for maintenance and accessibility test reliability."
+          git config user.name "scripture-trails-release-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -u
+          git commit -m "chore(release): generate v1.23.1"
+          GITHUB_BASE_REF=main npm run build
+          git push origin HEAD:release/1.23.1-dependency-maintenance
