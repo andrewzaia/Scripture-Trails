@@ -1,6 +1,6 @@
 {
   "name": "scripture-trails",
-  "version": "1.23.0",
+  "version": "1.23.1",
   "private": true,
   "type": "module",
   "description": "A Bible reader with ESV, NASB20, NIV and NKJV translations and visual Scripture discovery",
@@ -22,9 +22,9 @@
     "check:live-v1": "node scripts/check-live-v1.mjs"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.65.1",
-    "wrangler": "^4.162.0"
+    "wrangler": "^4.169.1"
   },
   "engines": {
     "node": ">=22"

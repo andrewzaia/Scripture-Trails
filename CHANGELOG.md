@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.23.1 - 09/12/2026: Accessibility and deployment tooling maintenance
+
+- Update axe-core Playwright to 4.14.1 and Wrangler to 4.169.1 for maintenance and accessibility test reliability.
+
 ## 1.23.0 - 23/11/2026: Expanded Scripture quotation register
 
 - Add eight source-classified Old Testament quotation pairs in Romans 15 and Hebrews 3, with publisher references and contextual limitations.
